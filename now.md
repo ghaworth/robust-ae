@@ -3,7 +3,7 @@ layout: default
 permalink: /now/
 ---
 # Now
-*Updated 22 June 2026. South Croydon.*
+*Updated 10th September 2026. South Croydon.*
 
 Current client work:
 
