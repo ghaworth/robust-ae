@@ -2,7 +2,7 @@
 layout: default
 ---
 
-![Robust AE](assets/logo.png)
+![Robust AE](assets/logo.png){:.logo}
 
 <span class="fuchsia">**Robust AE Ltd**</span> is run by me, [George Haworth](/cv)<span class="purple"></span>. I design and build control system hardware and embedded firmware for companies developing their own products. 
 
