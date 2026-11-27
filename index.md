@@ -4,7 +4,7 @@ layout: default
 
 ![Robust AE](assets/logo.png)
 
-<span class="fuchsia">**Robust AE Ltd**</span> is run by me [George Haworth](/cv) <span class="purple"></span>. I design and build control system hardware and embedded firmware for companies developing their own products. 
+<span class="fuchsia">**Robust AE Ltd**</span> is run by me [George Haworth](/cv)<span class="purple"></span>. I design and build control system hardware and embedded firmware for companies developing their own products. 
 
 I've worked with green-tech startups, utility companies, and industrial clients, taking designs from conception through to a robust working product. My range of experience gives me a vantage point to spot problems between firmware, hardware and control panels that narrow specialists may miss.
 
