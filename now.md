@@ -13,7 +13,7 @@ Current client work:
 Running alongside:
 
 - Chartered Engineer application through the IET experiential pathway. Writing up a decade of embedded and industrial controls work against the UK-SPEC competences.
-- Figuring out how to improve my critical thinking.
+- Figuring out how to improve my critical thinking: reading "Thinking, Fast and Slow" by Daniel Kahneman.
 - Refurbing my kitchen.
   
 ---
