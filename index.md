@@ -15,8 +15,6 @@ Email enquiries to [info@robust-ae.com](mailto:info@robust-ae.com) with a specif
 
 [What I'm working on now](/now/)
 
-[People whose sites I like](/friends/)
-
 My GitHub [github.com/ghaworth](https://github.com/ghaworth) is also worth a look.
 
 ---
