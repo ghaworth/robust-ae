@@ -8,12 +8,7 @@ layout: default
 
 I've worked with green-tech startups, utility companies, and industrial clients, taking designs from conception through to a robust working product. My range of experience gives me a vantage point to spot problems between firmware, hardware and control panels that narrow specialists may miss.
 
-- **Embedded systems.** Firmware on microcontrollers, primarily Rust on Cortex-M.
-- **FPGA development.** Verilog RTL targeting Xilinx Artix-7, using the openXC7 open-source toolchain.
-- **IEC 61131-3 programming.** Industrial control logic in Siemens TIA Portal (SCL) and CODESYS.
-- **Electrical engineering.** Control panel design and build to BS EN 61439, installation work to BS 7671.
-
-Email enquiries to [info@robust-ae.com](mailto:info@robust-ae.com) with a specific technical question. 
+Email [info@robust-ae.com](mailto:info@robust-ae.com) with a description of what you're building and what you need help with. If I can help, I will; if not, I might know someone who can. 
 
 [What I'm working on now](/now/)
 
