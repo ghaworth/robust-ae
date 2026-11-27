@@ -27,6 +27,7 @@ img {
   display: block;
   filter: invert(1);
 }
+.logo { max-width: 70%;}
 
 a {
   color: var(--c-accent);
