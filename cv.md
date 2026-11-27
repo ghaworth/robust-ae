@@ -12,6 +12,7 @@ Electrical engineer and embedded systems developer.
 ---
 
 As an electrical and embedded systems engineer I operate at the intersection of disciplines that are often siloed. I am equally comfortable writing low-level firmware for MCUs as I am designing and building BS EN 61439 compliant control panels, or designing safety circuits. This positions me to take the lead on projects spanning multiple engineering disciplines, and to draw lines of connection not necessarily visible to those working within their respective silos.  
+
 I treat the practice of actually figuring things out for myself as a discipline worth cultivating. This involves being stuck or wrong much of the time, but tolerating that discomfort long enough to find the way through is a prerequisite for a meaningful working life. 
 
 ---
