@@ -4,7 +4,9 @@ layout: default
 
 ![Robust AE](assets/logo.png)
 
-<span class="fuchsia">**Robust AE Ltd**</span> is an electrical engineering and embedded systems consultancy based in South Croydon. The work spans embedded firmware, FPGA logic, industrial control programming, and the electrical infrastructure those systems run in. The company is run by [George Haworth](/cv), <span class="purple">MIET</span>.
+<span class="fuchsia">**Robust AE Ltd**</span> is run by me [George Haworth](/cv) <span class="purple"></span>. I design and build control system hardware and embedded firmware for companies developing their own products. 
+
+I've worked with green-tech startups, utility companies, and industrial clients, taking designs from conception through to a robust working product. My range of experience gives me a vantage point to spot problems between firmware, hardware and control panels that narrow specialists may miss.
 
 - **Embedded systems.** Firmware on microcontrollers, primarily Rust on Cortex-M.
 - **FPGA development.** Verilog RTL targeting Xilinx Artix-7, using the openXC7 open-source toolchain.
