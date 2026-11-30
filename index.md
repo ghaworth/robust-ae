@@ -4,7 +4,7 @@ layout: default
 
 ![Robust AE](assets/logo.png){:.logo}
 
-- **Embedded firmware development.** Microcontrollers and IEC 61131-3.
+- **Embedded firmware development.** Microcontrollers, FPGAs and IEC 61131-3.
 - **Control system design.** Functional design specification and electrical design.
 - **Control panel build.** To 61439. 
 
