@@ -13,7 +13,8 @@ coil to debounce any momentary blips on the alarm contacts.
 
 Running alongside:
 
-- Reading "The Craftsman" by Richard Sennett. Seems so far to be about doing a good job even if nobody is looking over your shoulder Vs instrumental motivations; a bit like "Zen and the Art of Motorcycle Maintenance". I like it!
+- Reading "The Craftsman" by Richard Sennett. Seems so far to be about doing a good job even if nobody is looking over your shoulder Vs instrumental motivations.
+A bit like "Zen and the Art of Motorcycle Maintenance". I like it!
 - Christmas in Prague with the family.
   
 ---
