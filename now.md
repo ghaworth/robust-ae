@@ -3,17 +3,17 @@ layout: default
 permalink: /now/
 ---
 # Now
-*Updated 27th November 2026. South Croydon.*
+*Updated 26th December 2026. Prague.*
 
 Current client work:
 
-- Air-source heat pump controls project. Electrical design plus the embedded firmware control logic: bang-bang compressor with anti-cycle protection, electronic expansion valve superheat PID, weather compensation as feedforward control. Taking a project from prototype to first releasable product.
-- Vertical farming control panels for Square Mile Farms: control panel re-design to provide extra-low voltage outputs for lights, fans and pump.
+- Working out safety interlock for Square Mile Farms grow unit; shunt-trip + contactor wired into heat alarm with volt-free
+contacts. Contactor held in by heat alarm COM>NC, shunt-trip wired to NO. This achieves fail-safe wiring on heat alarm control curcuit + automaic power restoration in the event of a power cycle on supply. Oh yeah, and an on-delay timer before the shunt-trip
+coil to debounce any momentary blips on the alarm contacts. 
 
 Running alongside:
 
-- Chartered Engineer application through the IET experiential pathway. Writing up a decade of embedded and industrial controls work against the UK-SPEC competences.
-- Figuring out how to improve my critical thinking: reading "Thinking, Fast and Slow" by Daniel Kahneman.
-- Refurbing my kitchen.
+- Reading "The Craftsman" by Richard Sennett. Seems so far to be about doing a good job even if nobody is looking over your shoulder Vs instrumental motivations; a bit like "Zen and the Art of Motorcycle Maintenance". I like it!
+- Christmas in Prague with the family.
   
 ---
