@@ -61,9 +61,4 @@ A bit like "Zen and the Art of Motorcycle Maintenance". I like it!
   
 
 ---
-<script type="module">
-  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
-  mermaid.initialize({ startOnLoad: false, theme: 'dark' });
-  await mermaid.run({ querySelector: '.language-mermaid' });
-</script>
 
