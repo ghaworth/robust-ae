@@ -6,7 +6,8 @@ layout: default
 
 - **Embedded firmware development.** Microcontrollers, FPGAs and IEC 61131-3.
 - **Control system design.** Functional design specification and electrical design.
-- **Control panel build.** To 61439. 
+- **Control panel build.** To 61439.
+  
 ```mermaid
 ---
 config:
@@ -34,6 +35,7 @@ flowchart TB
     style product fill:#1a1a1a,stroke:#e1e1e1,color:#e1e1e1,stroke-width:2px
     linkStyle default stroke:#1beb9e,color:#1beb9e,stroke-width:2px
 ```
+{:.chart}
 
 <span class="fuchsia">**Robust AE Ltd**</span> is run by me, [George Haworth](/cv)<span class="purple"></span>. I design and build control system hardware and embedded firmware for companies developing their own products. 
 
