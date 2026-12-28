@@ -7,7 +7,7 @@ title: George Haworth
 
 Electrical engineer and embedded systems developer.
 
-[LinkedIn](https://linkedin.com/in/[YOUR-LINKEDIN-SLUG]) · [github.com/ghaworth](https://github.com/ghaworth)
+[LinkedIn](https://www.linkedin.com/in/george-haworth-/)· [github.com/ghaworth](https://github.com/ghaworth)
 
 ---
 
