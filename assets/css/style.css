@@ -76,6 +76,9 @@ em {
   font-style: normal;
 }
 
+ul:has(+ .chart svg) { display: none; }
+.chart code:not([data-processed]) { display: none; }
+
 /* Utility colour spans for inline use */
 .purple  { color: var(--c-purple); }
 .fuchsia { color: var(--c-fuchsia); }
