@@ -86,3 +86,6 @@ ul:has(+ .chart svg) { display: none; }
 .orange  { color: var(--c-orange); }
 .yellow  { color: var(--c-yellow); }
 .grey    { color: var(--c-grey); }
+
+.language-mermaid { letter-spacing: 0; }
+.language-mermaid foreignObject { overflow: visible; }
