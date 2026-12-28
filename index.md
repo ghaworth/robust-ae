@@ -15,25 +15,35 @@ config:
   fontFamily: "'IBM Plex Mono', monospace"
   themeVariables:
     edgeLabelBackground: "#1a1a1a"
+  flowchart:
+    padding: 6
+    nodeSpacing: 10
+    rankSpacing: 28
+    wrappingWidth: 300
 ---
 flowchart TB
-    subgraph panel["control panel · 230/400 V"]
-        subgraph circuit["control circuit · 24 V"]
-            firmware["firmware · 3.3 V"]
+    subgraph panel[" "]
+        build["control panel build<br/><small style='color:#e1e1e1'>to 61439</small>"]
+        subgraph system[" "]
+            design["control system design<br/><small style='color:#e1e1e1'>functional design specification<br/>and electrical design</small>"]
+            firmware["embedded firmware<br/>development<br/><small style='color:#e1e1e1'>microcontrollers, FPGAs<br/>and IEC 61131-3</small>"]
         end
     end
     product["your product"]
 
+    build ~~~ design ~~~ firmware
     firmware act@-->|actuate| product
     product sense@-->|measure| firmware
     act@{ animate: true }
     sense@{ animate: true }
 
-    style panel fill:#1a1a1a,stroke:#ff9528,color:#ff9528,stroke-width:2px
-    style circuit fill:#1a1a1a,stroke:#ff45b4,color:#ff45b4,stroke-width:2px
+    style panel fill:#1a1a1a,stroke:#ff9528,stroke-width:2px
+    style system fill:#1a1a1a,stroke:#ff45b4,stroke-width:2px
+    style build fill:none,stroke:none,color:#ff9528
+    style design fill:none,stroke:none,color:#ff45b4
     style firmware fill:#1a1a1a,stroke:#18b6ff,color:#18b6ff,stroke-width:2px
     style product fill:#1a1a1a,stroke:#e1e1e1,color:#e1e1e1,stroke-width:2px
-    linkStyle default stroke:#1beb9e,color:#1beb9e,stroke-width:2px
+    linkStyle 2,3 stroke:#1beb9e,color:#1beb9e,stroke-width:2px
 ```
 {:.chart}
 
